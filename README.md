@@ -1,7 +1,7 @@
 # Sistem Informasi Perpustakaan
 
 ## Deskripsi Aplikasi
-Aplikasi web **Sistem Informasi Perpustakaan** berbasis Laravel untuk mengelola data buku, anggota, dan transaksi peminjaman buku. Aplikasi ini dibangun sebagai tugas mata kuliah Pemrograman Web.
+Aplikasi web **Sistem Informasi Perpustakaan** berbasis Laravel untuk mengelola data buku, anggota, dan transaksi peminjaman buku. Aplikasi ini dibangun sebagai tugas mata kuliah Penerapan teknologi internet.
 
 ## Fitur Utama
 - **Login** — Autentikasi petugas perpustakaan
